@@ -161,3 +161,14 @@ footer a:hover,footer a:focus-visible{color:var(--g)}
 .closing-sub{margin-top:20px;color:#f3e9d6;font-size:clamp(15px,3vw,26px);font-weight:700;letter-spacing:.62em;text-indent:.62em}
 .closing-sub b{color:#ffb03a}
 .closing-copy{margin-top:30px;color:#5c5c64;font-size:11px;letter-spacing:.34em;text-transform:uppercase}
+
+/* --- Hero in the new design language (approved by Brad Dec 11 2026) --- */
+.hero-new{position:relative;background-color:#050607;background-image:radial-gradient(120% 90% at 50% -10%,rgba(255,140,40,.16) 0%,rgba(26,13,5,.55) 45%,#050607 80%)}
+.hero-new h1{background:linear-gradient(180deg,#fff6e0 0%,#ffd98a 30%,#ff9d2e 58%,#e2540a 82%,#7a2402 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 0 22px rgba(255,130,30,.30))}
+.hero-new .kicker{color:#ffcf87;border-color:rgba(255,160,60,.45);background:rgba(255,140,40,.06)}
+.hero-new .kicker .dot{background:#ffb03a;box-shadow:0 0 10px rgba(255,160,50,.9)}
+.hero-new .tagline{color:#f5efe2}
+.hero-new .whisper{color:#b9b2a4}
+.hero-new .evolve{color:#ffcf87;text-shadow:0 0 16px rgba(255,160,50,.45)}
+.hero-new .cta{background:linear-gradient(180deg,#ffb03a,#e2540a);color:#1a0d05;border:1px solid rgba(255,190,90,.7);box-shadow:0 0 24px rgba(255,130,30,.35)}
+.hero-new .art img{border-color:rgba(255,160,60,.35);box-shadow:0 0 60px rgba(255,130,30,.16)}
